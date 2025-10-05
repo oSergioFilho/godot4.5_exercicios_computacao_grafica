@@ -1,0 +1,13 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1759625575
+README.txt::TextFile::-1::1759625563::0::1::::<><><>0<>0<><>::
+::res://scenes/::1759625563
+Circulo2D.tscn::PackedScene::-1::1759625563::0::1::::<><><>0<>0<><>::res://scripts/CirculoInterativo.gd
+FormaL3D.tscn::PackedScene::-1::1759625563::0::1::::<><><>0<>0<><>::res://scripts/FormaL.gd
+Menu.tscn::PackedScene::-1::1759625563::0::1::::<><><>0<>0<><>::res://scripts/Menu.gd
+Quadratica2D.tscn::PackedScene::-1::1759625563::0::1::::<><><>0<>0<><>::res://scripts/Quadratica.gd
+::res://scripts/::1759625563
+CirculoInterativo.gd::GDScript::8413229525665406243::1759625563::0::1::::<>Node2D<><>0<>0<><>::
+FormaL.gd::GDScript::7648850325299799619::1759625563::0::1::::<>Node3D<><>0<>0<><>::
+Menu.gd::GDScript::2731139289834097389::1759625563::0::1::::<>Control<><>0<>0<><>::
+Quadratica.gd::GDScript::7407632971065258357::1759625563::0::1::::<>Node2D<><>0<>0<><>::

@@ -1,0 +1,47 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/Menu.gd" id=1]
+
+[node name="Menu" type="Control"]
+script = ExtResource("1")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Title" type="Label" parent="."]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 620.0
+offset_bottom = 60.0
+text = "Exercícios Godot 4.5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnQuad" type="Button" parent="."]
+offset_left = 160.0
+offset_top = 100.0
+offset_right = 560.0
+offset_bottom = 144.0
+text = "Exercício 01 — Quadrática 2D"
+
+[node name="BtnCirc" type="Button" parent="."]
+offset_left = 160.0
+offset_top = 154.0
+offset_right = 560.0
+offset_bottom = 198.0
+text = "Exercício 02 — Círculo 2D"
+
+[node name="BtnL" type="Button" parent="."]
+offset_left = 160.0
+offset_top = 208.0
+offset_right = 560.0
+offset_bottom = 252.0
+text = "Exercício 03 — Forma L 3D"
+
+[node name="Tip" type="Label" parent="."]
+offset_left = 20.0
+offset_top = 270.0
+offset_right = 620.0
+offset_bottom = 310.0
+text = "Dica: ESC volta ao menu em qualquer cena."
+horizontal_alignment = 1

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bi4p8chl5l66m"]
+
+[ext_resource type="Script" uid="uid://ddskvrqgjqt70" path="res://scripts/Quadratica.gd" id="1"]
+
+[node name="Quadratica2D" type="Node2D"]
+script = ExtResource("1")
